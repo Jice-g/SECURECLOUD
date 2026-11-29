@@ -21,7 +21,7 @@ namespace {
 //   muted     #6B7488   secondary text
 const char* const STYLE_SHEET = R"qss(
 
-* ---------- Windows ---------- */
+/* ---------- Windows ---------- */
 
 QDialog#UserLoginWindow,
 QMainWindow#ClientChatWindow {
