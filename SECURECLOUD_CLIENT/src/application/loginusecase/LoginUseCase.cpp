@@ -46,7 +46,7 @@ void LoginUseCase::execute(const std::string& strLogin, const std::string& passw
     //    and onGatewayFinished() ignores any answer received while not busy.
     m_busy = true;
     try {
-        m_gateway.login(LoginRequestDTO{*login, password});
+        m_gateway.login(LoginRequestDTO{*login, password}); // login is an object UserLogin *login is its body
     } catch (const std::exception&) {
         // A technical failure of the adapter: the use case is free again and tells the UI.
         m_busy = false;

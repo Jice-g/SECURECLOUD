@@ -1,0 +1,29 @@
+=====================================================
+SecureCloud Client - Infrastructure tests (AuthJsonMapper)
+=====================================================
+
+Tests passed : 19
+Tests failed : 0
+Total checks : 93
+
+  [OK]     test_BuildLoginBody_HasTheThreeFieldsOfTheContract
+  [OK]     test_BuildLoginBody_LoginIsNormalizedPasswordIsNot
+  [OK]     test_BuildLoginBody_Utf8PasswordSurvives
+  [OK]     test_Parse200_CompleteBodyGivesASession
+  [OK]     test_Parse200_ExpiresAtIsNowPlusExpiresIn
+  [OK]     test_Parse200_EveryKnownRoleIsRead
+  [OK]     test_Parse200_UnknownFieldsAreIgnored
+  [OK]     test_Parse200_UnknownRoleIsInvalidResponseNeverADefault
+  [OK]     test_Parse200_UnreadableBodyIsInvalidResponse
+  [OK]     test_Parse200_MissingEmptyOrBadlyTypedTokensAreInvalidResponse
+  [OK]     test_Parse200_BadExpiresInIsInvalidResponse
+  [OK]     test_Parse200_BadUserIsInvalidResponse
+  [OK]     test_Parse200_LoginRejectedByTheDomainIsInvalidResponse
+  [OK]     test_ParseErrors_EveryStatusGivesItsAuthError
+  [OK]     test_ParseErrors_TheBodyOfAnErrorIsNotRead
+  [OK]     test_ParseErrors_RateLimitedKeepsItsDelay
+  [OK]     test_ParseErrors_OtherErrorsDoNotCarryADelay
+  [OK]     test_Parse5xx_ServiceUnavailableOnTheStatusAlone
+  [OK]     test_ParseOtherStatuses_InvalidResponse
+
+End of report.

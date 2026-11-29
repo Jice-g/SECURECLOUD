@@ -1,0 +1,32 @@
+=====================================================
+SecureCloud Client - Application tests (AuthResult, LoginUseCase)
+=====================================================
+
+Tests passed : 22
+Tests failed : 0
+Total checks : 234
+
+  [OK]     test_AuthError_ToStringIsDistinctAndNonEmpty
+  [OK]     test_AuthSession_ExposesWhatItWasGiven
+  [OK]     test_AuthSession_RejectsEmptyTokens
+  [OK]     test_AuthResult_Success
+  [OK]     test_AuthResult_Failure
+  [OK]     test_AuthResult_FailureDefaultsAndClampsRetryAfter
+  [OK]     test_Login_SuccessOpensSessionAndReturnsLoginAndRole
+  [OK]     test_Login_NormalizesLoginBeforeCallingThePort
+  [OK]     test_Login_PasswordIsSentUnmodified
+  [OK]     test_Login_SecondSuccessReplacesTheSession
+  [OK]     test_Login_BadLoginIsInvalidInputWithoutCall
+  [OK]     test_Login_BadPasswordIsInvalidInputWithoutCall
+  [OK]     test_Login_PasswordLimitIsCountedInBytes
+  [OK]     test_Login_EveryPortErrorIsPropagatedWithoutSession
+  [OK]     test_Login_RateLimitedKeepsItsDelay
+  [OK]     test_Login_FailureDoesNotCloseAnOpenSession
+  [OK]     test_Login_TechnicalFailureOfThePortBecomesInvalidResponseAndFreesTheUseCase
+  [OK]     test_Login_IsBusyBeforeDuringAndAfter
+  [OK]     test_Login_SecondExecuteWhileRunningIsIgnored
+  [OK]     test_Login_AnswerWithoutRunningLoginIsIgnored
+  [OK]     test_Login_InvalidInputDoesNotMakeTheUseCaseBusy
+  [OK]     test_Login_SuccessOutcomeNeverCarriesAToken
+
+End of report.

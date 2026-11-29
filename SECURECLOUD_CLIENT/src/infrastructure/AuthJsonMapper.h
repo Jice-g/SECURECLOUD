@@ -22,15 +22,16 @@ namespace infrastructure {
 class AuthJsonMapper final {
 
 public:
+
     AuthJsonMapper() = delete;  // only static functions
 
     /// @brief Builds the JSON body of POST /auth/login.
     /// @param request the normalized login and the raw password (sent unmodified, spaces included).
     /// @return UTF-8 JSON: {"login": "<normalized>", "password": "<raw>", "mfa_code": null}
-    ///         (compact; keys in alphabetical order, which JSON allows).
     ///
     [[nodiscard]]
     static QByteArray buildLoginBody(const application::LoginRequestDTO& request);
+
 
     /// @brief Turns an HTTP answer into an AuthResult (session or AuthError).
     /// @param httpStatus        the HTTP status code (200, 401...).

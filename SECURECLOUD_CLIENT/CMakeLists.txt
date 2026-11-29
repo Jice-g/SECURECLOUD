@@ -147,6 +147,23 @@ target_include_directories(run_session_manager_tests PRIVATE tests)
 add_test(NAME SessionManagerTests COMMAND run_session_manager_tests ${CMAKE_BINARY_DIR}/session_manager_report.txt)
 
 
+# ============================================================================
+# 2c. Infrastructure tests (console only, no network, no GUI)
+#      1. Test for the JSON mapper :
+#       buildLoginBody : build the JSON for the login HTTPS Request
+#       parseLoginResponse : read the JSON sent back by the Gateway
+# ============================================================================
+
+if(TARGET sc_infrastructure)
+    add_executable(run_infrastructure_tests
+        tests/infrastructure_tests/auth_json_mapper_test.cpp
+        tests/harness_test.h
+    )
+    target_link_libraries(run_infrastructure_tests PRIVATE sc_infrastructure)
+    target_include_directories(run_infrastructure_tests PRIVATE tests)
+    add_test(NAME InfrastructureTests COMMAND run_infrastructure_tests ${CMAKE_BINARY_DIR}/infrastructure_report.txt)
+endif()
+
 
 # =============================================================================
 # 3. Qt GUI (optional)

@@ -62,8 +62,9 @@ int main(int argc, char* argv[])
     infrastructure::DemoSessionGateway gateway;          // scripted, no network (DEMO ONLY)
 
 #else
-    // Settings from the environment (ADR UC1-19). SC_DEV_CA is EMPTY by default: only the system
-    // certificate authorities are trusted. In development, set SC_DEV_CA to the full path of dev-ca.pem.
+    // Settings from the environment (ADR UC1-19).
+    // SC_DEV_CA is EMPTY by default: only the system certificate authorities are trusted.
+    // In development, set SC_DEV_CA to the full path of dev-ca.pem.
     const auto env = QProcessEnvironment::systemEnvironment();
     infrastructure::GatewayConfig config;
     config.loginUrl   = QUrl(env.value(QStringLiteral("SC_GATEWAY_URL"), QStringLiteral("https://localhost:8443/auth/login")));
