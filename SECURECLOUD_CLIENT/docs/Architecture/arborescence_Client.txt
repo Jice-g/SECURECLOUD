@@ -47,12 +47,16 @@ SecureCloud-Client/
     │   │   ├── UserLogin.h / .cpp
     │   │   ├── MessageContent.h
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> origin/abdel
     │   │   ├── User.h
     │   │   ├── Message.h / .cpp
     │   │   ├── MessageId.h
     │   │   ├── Conversation.h
     │   │   ├── ConversationId.h
     │   │   └── AttachmentId.h
+<<<<<<< HEAD
 =======
     │   │   ├── User.h / .cpp
     │   │   ├── Message.h / .cpp
@@ -60,6 +64,8 @@ SecureCloud-Client/
     │   │   ├── Attachment.h / .cpp
     │   │   └── Alert.h / .cpp
 >>>>>>> abdel
+=======
+>>>>>>> origin/abdel
     │   │
     │   ├── repository/             # ← Interfaces
     │   │   ├── IUserRepository.h
@@ -67,6 +73,7 @@ SecureCloud-Client/
     │   │   ├── IConversationRepository.h
     │   │   └── RepositoryError.h
     │   │
+<<<<<<< HEAD
 <<<<<<< HEAD
     │   └── services/               # ← Pure rules, no I/O
     │       └──
@@ -76,6 +83,10 @@ SecureCloud-Client/
     │       ├── MessagingService.h / .cpp
     │       └── AlertService.h / .cpp
 >>>>>>> abdel
+=======
+    │   └── services/               # ← Pure rules, no I/O
+    │       └── 
+>>>>>>> origin/abdel
     │
     ├── application/                        # C++20 + Qt Core seulement (ADR UC1-17) -> bibliothèque sc_application
     │   ├── gateway/
