@@ -1,0 +1,22 @@
+
+
+Requête HTTPS : POST /auth/login
+=====================================
+
+POST https://localhost:8443/auth/login"
+-----------------------------
+Content Type Header
+---------------------------
+
+HTTP/1.1
+
+application/json; charset=utf-8
+
+Accept : application/json
+X-Request-Id : *<UUID>
+User-Agent : SecureCloud-Client/v0.1
+
+---
+
+{"access_token":"...","refresh_token":"...", "expires_in":900, "user":   /
+{"id":"USR1","login":"alice","role":"STD_USER"}}

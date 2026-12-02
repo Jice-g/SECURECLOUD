@@ -2,7 +2,7 @@
 SecureCloud Client - Domain Tests Report
 =====================================================
 
-Tests passed : 57
+Tests passed : 56
 Tests failed : 0
 Total checks : 162
 

@@ -1,0 +1,30 @@
+# What is NOT sent to the Docker daemon (build context). Keeps builds fast AND keeps secrets out.
+
+# --- Secrets: never in an image (User_Guide_Modes_Client.md section 6) ---
+*.pem
+*.key
+*.p12
+*.crt
+.env
+*.env
+deploy/
+
+# --- Build output and IDE files (Windows + Qt Creator) ---
+build/
+build-*/
+out/
+cmake-build-*/
+CMakeLists.txt.user*
+.vs/
+.vscode/
+.idea/
+*.exe
+*.dll
+*.obj
+
+# --- Git and docs are not needed to compile ---
+.git/
+.gitignore
+.gitattributes
+docs/
+*.md
